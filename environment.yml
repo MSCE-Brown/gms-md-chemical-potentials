@@ -3,8 +3,9 @@ channels:
   - conda-forge
 dependencies:
   - python>=3.10
-  - numpy
+  - numpy<2.4
   - pandas
   - scipy
   - matplotlib
   - jupyter
+  - seaborn>=0.12
